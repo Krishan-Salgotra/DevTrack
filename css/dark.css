@@ -1,0 +1,12 @@
+body.dark {
+  background: #121212;
+  color: #e0e0e0;
+}
+
+body.dark .card {
+  background: #1e1e1e;
+}
+
+body.dark .navbar {
+  background: #000;
+}

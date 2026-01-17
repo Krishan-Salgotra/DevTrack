@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>DevTrack</title>
+  <link rel="icon" href="assets/icons/favicon.ico">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/dark.css">
+</head>
+
+<body>
+<header class="navbar">
+  <h1>DevTrack</h1>
+  <nav>
+    <button id="themeToggle">🌙</button>
+  </nav>
+</header>
+
+<section class="container">
+  <h2>Create Task</h2>
+  <div class="form">
+    <input id="title" placeholder="Task title">
+    <textarea id="desc" placeholder="Description"></textarea>
+
+    <select id="priority">
+      <option>Low</option>
+      <option>Medium</option>
+      <option>High</option>
+    </select>
+
+    <select id="status">
+      <option>Todo</option>
+      <option>In Progress</option>
+      <option>Done</option>
+    </select>
+
+    <button onclick="addTask()">Add Task</button>
+  </div>
+</section>
+
+<section class="container">
+  <h2>Tasks</h2>
+
+  <div class="filters">
+    <select id="filterStatus" onchange="applyFilters()">
+      <option value="All">All Status</option>
+      <option value="Todo">Todo</option>
+      <option value="In Progress">In Progress</option>
+      <option value="Done">Done</option>
+    </select>
+
+    <select id="filterPriority" onchange="applyFilters()">
+      <option value="All">All Priority</option>
+      <option value="Low">Low</option>
+      <option value="Medium">Medium</option>
+      <option value="High">High</option>
+    </select>
+  </div>
+
+  <div id="taskList" class="grid"></div>
+</section>
+
+<footer>
+  <p>© 2026 DevTrack. Built with ❤️ using Vanilla JS</p>
+</footer>
+
+<script src="js/storage.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/filter.js"></script>
+<script src="js/app.js"></script>
+<script src="js/theme.js"></script>
+</body>
+</html>
